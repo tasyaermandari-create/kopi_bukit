@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kopi Bukit</string>
+    <string name="store_tagline">UMKM Khas Lampung</string>
+    <string name="catalog_banner_title">Cita Rasa Bukit Barisan</string>
+    <string name="catalog_banner_subtitle">Kopi robusta sangrai segar, camilan gurih, dan alat seduh rumahan.</string>
+    <string name="cart_button_label">Keranjang (%1$d)</string>
+    <string name="cart_button_cd">Keranjang belanja, %1$d produk dipilih</string>
+    <string name="add_button_label">Tambah</string>
+    <string name="add_button_cd">Tambah %1$s ke keranjang</string>
+    <string name="add_to_cart_detail_label">Tambah ke keranjang</string>
+    <string name="snackbar_added_to_cart">%1$s masuk keranjang</string>
+    <string name="filter_all">Semua</string>
+    <string name="category_coffee">Kopi</string>
+    <string name="category_snack">Camilan</string>
+    <string name="category_equipment">Peralatan</string>
+    <string name="product_count_label">%1$d produk tersedia</string>
+    <string name="empty_search_message">Produk tidak ditemukan. Coba kata kunci lain atau pilih kategori Semua.</string>
+    <string name="search_placeholder">Cari nama produk…</string>
+    <string name="search_field_cd">Kolom pencarian nama produk</string>
+    <string name="clear_search_cd">Hapus kata kunci pencarian</string>
+    <string name="sort_menu_cd">Pilih urutan produk, aktif: %1$s</string>
+    <string name="reset_filter_label">Tampilkan Semua Produk</string>
+    <string name="cart_sheet_title">Keranjang Belanja</string>
+    <string name="cart_item_count_badge">%1$d barang</string>
+    <string name="cart_empty_message">Keranjang masih kosong. Pilih produk lalu tekan Tambah.</string>
+    <string name="cart_subtotal_label">Subtotal</string>
+    <string name="cart_close_cd">Tutup keranjang belanja</string>
+    <string name="cart_decrease_cd">Kurangi jumlah %1$s</string>
+    <string name="cart_increase_cd">Tambah jumlah %1$s</string>
+    <string name="cart_qty_cd">Jumlah %1$s: %2$d</string>
+    <string name="product_card_cd">Lihat detail %1$s</string>
+    <string name="detail_close_cd">Tutup detail produk</string>
+    <string name="order_section_title">Data Pengiriman</string>
+    <string name="recipient_name_label">Nama penerima</string>
+    <string name="recipient_name_placeholder">Masukkan nama lengkap Anda</string>
+    <string name="recipient_address_label">Alamat lengkap</string>
+    <string name="recipient_address_placeholder">Nama jalan, nomor rumah, kecamatan, kota</string>
+    <string name="whatsapp_order_button">Pesan lewat WhatsApp</string>
+    <string name="whatsapp_not_found_message">WhatsApp atau peramban tidak ditemukan di perangkat ini. Silakan pasang WhatsApp terlebih dahulu untuk melanjutkan pesanan.</string>
+</resources>

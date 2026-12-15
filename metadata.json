@@ -1,0 +1,6 @@
+{
+  "name": "Kopi Bukit",
+  "description": "Toko online UMKM Kopi Bukit yang menjual kopi, camilan, dan peralatan seduh khas Lampung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
